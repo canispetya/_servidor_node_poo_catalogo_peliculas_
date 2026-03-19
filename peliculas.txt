@@ -1,0 +1,16 @@
+2001 Odisea en el espacio,Stanley Kubrick,1968
+The Matrix,Lilly Wachowski Lana Wachowski,1999
+Inception,Christopher Nolan,2010
+El Padrino,Francis Ford Coppola,1972
+Interstellar,Christopher Nolan,2014
+Orgullo y Prejuicio,Joe Wright,2005
+Pulp Fiction,Quentin Tarantino,1994
+The Shawshank Redemption,Frank Darabont,1994
+Parasite,Bong Joon-ho,2019
+The Dark Knight,Christopher Nolan,2008
+Seven Samurai,Akira Kurosawa,1954
+Goodfellas,Martin Scorsese,1990
+The Silence of the Lambs,Jonathan Demme,1991
+Spirited Away,Hayao Miyazaki,2001
+Gladiator,Ridley Scott,2000
+The Departed,Martin Scorsese,2006
